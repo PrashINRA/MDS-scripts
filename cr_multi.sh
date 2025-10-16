@@ -9,8 +9,7 @@
 #SBATCH --mail-type=END,FAIL
 #SBATCH --mail-user=m.afechkar@amsterdamumc.nl
 
-module load cellranger
-
+module load cellranger/9.0.0
 # Defining base paths
 BASE_DIR="/net/beegfs/scratch/mafechkar/MDS_Data"
 CONFIG_FILE="$BASE_DIR/metadata/multi_config.csv"
